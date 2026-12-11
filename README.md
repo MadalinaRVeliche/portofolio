@@ -8,34 +8,9 @@ A collection of hands-on projects focused on vehicle simulation, Android Automot
 
 | Project | Focus | Explore |
 | --- | --- | --- |
-| **[VirtualECULab](#virtualeculab)** | CAN, CAPL & ADAS simulation | [Live demo](https://virtualeculab.onrender.com/) · [CI results](https://github.com/MadalinaRVeliche/VirtualECULab/actions) |
 | **[Vehicle Health Dashboard](#vehicle-health-dashboard)** | Android Automotive, KUKSA & ECU diagnostics | [Repository](https://github.com/MadalinaRVeliche/VehicleHealthDashboard) · [Video demo](https://github.com/MadalinaRVeliche/VehicleHealthDashboard/blob/main/docs/demo/vehicle-health-demo.mp4) · [CI results](https://github.com/MadalinaRVeliche/VehicleHealthDashboard/actions) |
-| **[Personal Finance Tracker](#personal-finance-tracker)** | Full-stack web application | [Live demo](https://personal-finance-tracker-ac7w.onrender.com/) · [CI results](https://github.com/MadalinaRVeliche/PersonalFinanceTracker/actions) |
-
----
-
-## VirtualECULab
-
-**CAN & CAPL Simulation Workbench**
-
-A browser-based automotive lab for exploring CAN communication, CAPL programming and ADAS testing through deterministic simulation.
-
-**React · FastAPI · Python · PostgreSQL · CAN · CAPL · Playwright**
-
-[**Launch live demo**](https://virtualeculab.onrender.com/) · [Automated test runs](https://github.com/MadalinaRVeliche/VirtualECULab/actions)
-
-[![VirtualECULab — CAN and CAPL simulation workbench](docs/screenshots/virtual-ecu-lab.png)](https://virtualeculab.onrender.com/)
-
-**Key features**
-
-- Interactive CAPL workbench with CAN frame injection and trace inspection.
-- Deterministic execution using an explicit virtual clock.
-- Trace checks with expected frames, timing constraints and PASS/FAIL verdicts.
-- Romanian-language theory reference and quizzes with persistent progress.
-
-**Try it:** Open Workbench → Start measurement → Inject Rx. Inspect the decoded speed of **100 km/h**, then select Run trace check to verify the expected outgoing frame and timing.
-
-**Quality engineering:** Backend, frontend and Playwright checks run in GitHub Actions, including tests against PostgreSQL.
+| **[VirtualECULab](#virtualeculab)** | CAN, CAPL & ADAS simulation | [Repository](https://github.com/MadalinaRVeliche/VirtualECULab) · [Live demo](https://virtualeculab.onrender.com/) · [CI results](https://github.com/MadalinaRVeliche/VirtualECULab/actions) |
+| **[Personal Finance Tracker](#personal-finance-tracker)** | Full-stack web application | [Repository](https://github.com/MadalinaRVeliche/PersonalFinanceTracker) · [Live demo](https://personal-finance-tracker-ac7w.onrender.com/) · [CI results](https://github.com/MadalinaRVeliche/PersonalFinanceTracker/actions) |
 
 ---
 
@@ -47,7 +22,7 @@ An Android Automotive proof of concept that reads vehicle telemetry from Eclipse
 
 **Kotlin · Jetpack Compose · MVVM · Hilt · Room · Eclipse KUKSA · gRPC · Docker**
 
-[**Watch video demo**](https://github.com/MadalinaRVeliche/VehicleHealthDashboard/blob/main/docs/demo/vehicle-health-demo.mp4) · [Automated test runs](https://github.com/MadalinaRVeliche/VehicleHealthDashboard/actions)
+[**Repository**](https://github.com/MadalinaRVeliche/VehicleHealthDashboard) · [**Watch video demo**](https://github.com/MadalinaRVeliche/VehicleHealthDashboard/blob/main/docs/demo/vehicle-health-demo.mp4) · [Automated test runs](https://github.com/MadalinaRVeliche/VehicleHealthDashboard/actions)
 
 [![Vehicle Health Dashboard — four automotive application screens](docs/screenshots/vehicle-health-dashboard.png)](https://github.com/MadalinaRVeliche/VehicleHealthDashboard)
 
@@ -65,6 +40,31 @@ An Android Automotive proof of concept that reads vehicle telemetry from Eclipse
 
 ---
 
+## VirtualECULab
+
+**CAN & CAPL Simulation Workbench**
+
+A browser-based automotive lab for exploring CAN communication, CAPL programming and ADAS testing through deterministic simulation.
+
+**React · FastAPI · Python · PostgreSQL · CAN · CAPL · Playwright**
+
+[**Repository**](https://github.com/MadalinaRVeliche/VirtualECULab) · [**Launch live demo**](https://virtualeculab.onrender.com/) · [Automated test runs](https://github.com/MadalinaRVeliche/VirtualECULab/actions)
+
+[![VirtualECULab — CAN and CAPL simulation workbench](docs/screenshots/virtual-ecu-lab.png)](https://virtualeculab.onrender.com/)
+
+**Key features**
+
+- Interactive CAPL workbench with CAN frame injection and trace inspection.
+- Deterministic execution using an explicit virtual clock.
+- Trace checks with expected frames, timing constraints and PASS/FAIL verdicts.
+- Romanian-language theory reference and quizzes with persistent progress.
+
+**Try it:** Open Workbench → Start measurement → Inject Rx. Inspect the decoded speed of **100 km/h**, then select Run trace check to verify the expected outgoing frame and timing.
+
+**Quality engineering:** Backend, frontend and Playwright checks run in GitHub Actions, including tests against PostgreSQL.
+
+---
+
 ## Personal Finance Tracker
 
 **Full-Stack Web Application | Personal Finance Management**
@@ -73,7 +73,7 @@ A finance application with a React and TypeScript frontend, a FastAPI backend an
 
 **React · TypeScript · FastAPI · Python · PostgreSQL · Docker · pytest · Vitest · Playwright**
 
-[**Launch live demo**](https://personal-finance-tracker-ac7w.onrender.com/) · [Automated test runs](https://github.com/MadalinaRVeliche/PersonalFinanceTracker/actions)
+[**Repository**](https://github.com/MadalinaRVeliche/PersonalFinanceTracker) · [**Launch live demo**](https://personal-finance-tracker-ac7w.onrender.com/) · [Automated test runs](https://github.com/MadalinaRVeliche/PersonalFinanceTracker/actions)
 
 [![Personal Finance Tracker — monthly totals and spending breakdown](docs/screenshots/personal-finance-tracker.png)](https://personal-finance-tracker-ac7w.onrender.com/)
 
