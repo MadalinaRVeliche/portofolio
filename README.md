@@ -1,37 +1,105 @@
-# Mădălina Roxana Veliche · Project Portfolio
+# Mădălina Roxana Veliche | Project Portfolio
 
-Three personal projects covering automotive simulation, vehicle diagnostics, and full-stack development. Each project includes a scenario you can try or walk through in an interview.
+**Automotive Software · Full-Stack Development · Test Automation**
 
-## VirtualECULab · CAN and CAPL Simulation Workbench
+A collection of hands-on projects focused on vehicle simulation, Android Automotive applications, full-stack development and software quality. Each project includes a practical demo and automated testing.
 
-A browser-based lab for learning CAN communication, CAPL programming, and ADAS testing. The React workbench sends a CAPL program and its ordered inputs to a FastAPI simulator. An explicit virtual clock makes the simulation repeatable, so the same inputs produce the same trace and test verdict. The lab also includes a Romanian-language theory reference and a quiz with PostgreSQL-backed progress.
+## Featured projects
 
-**Try it.** In **Workbench**, select **Start measurement**, then **Inject Rx** with the default values. The CAN trace shows the incoming and outgoing frames, and the decoded speed is **100 km/h**. Select **Run trace check** to see a **PASS** for the expected outgoing frame within the deadline.
+| Project | Focus | Explore |
+| --- | --- | --- |
+| **[VirtualECULab](#virtualeculab)** | CAN, CAPL & ADAS simulation | [Live demo](https://virtualeculab.onrender.com/) · [CI results](https://github.com/MadalinaRVeliche/VirtualECULab/actions) |
+| **[Vehicle Health Dashboard](#vehicle-health-dashboard)** | Android Automotive, KUKSA & ECU diagnostics | [Repository](https://github.com/MadalinaRVeliche/VehicleHealthDashboard) · [Video demo](https://github.com/MadalinaRVeliche/VehicleHealthDashboard/blob/main/docs/demo/vehicle-health-demo.mp4) · [CI results](https://github.com/MadalinaRVeliche/VehicleHealthDashboard/actions) |
+| **[Personal Finance Tracker](#personal-finance-tracker)** | Full-stack web application | [Live demo](https://personal-finance-tracker-ac7w.onrender.com/) · [CI results](https://github.com/MadalinaRVeliche/PersonalFinanceTracker/actions) |
 
-**Testing.** The GitHub Actions workflow runs backend, frontend, and Playwright checks, including tests against PostgreSQL.
+---
 
-[Live demo](https://virtualeculab.onrender.com/) · [CI test runs](https://github.com/MadalinaRVeliche/VirtualECULab/actions)
+## VirtualECULab
 
-![VirtualECULab CAN and CAPL simulation workbench](docs/screenshots/virtual-ecu-lab.png)
+**CAN & CAPL Simulation Workbench**
 
-## Personal Finance Tracker · Full-Stack Web Application
+A browser-based automotive lab for exploring CAN communication, CAPL programming and ADAS testing through deterministic simulation.
 
-A finance app that grew from a browser-only prototype into a React and TypeScript frontend backed by FastAPI and PostgreSQL. The API scopes queries to the authenticated user and validates transaction data. To make the app easy to try, the public demo creates a temporary account with fictional transactions, a 30-minute session, and automatic cleanup.
+**React · FastAPI · Python · PostgreSQL · CAN · CAPL · Playwright**
 
-**Try it.** Select **Try Demo — No Account Needed**. Review the monthly totals and spending by category, then add a sample expense and see how it changes the dashboard.
+[**Launch live demo**](https://virtualeculab.onrender.com/) · [Automated test runs](https://github.com/MadalinaRVeliche/VirtualECULab/actions)
 
-**Testing.** pytest covers authentication, authorization, and validation, while Vitest and Playwright cover the frontend and end-to-end flows. GitHub Actions also checks the Docker build.
+[![VirtualECULab — CAN and CAPL simulation workbench](docs/screenshots/virtual-ecu-lab.png)](https://virtualeculab.onrender.com/)
 
-[Live demo](https://personal-finance-tracker-ac7w.onrender.com/) · [CI test runs](https://github.com/MadalinaRVeliche/PersonalFinanceTracker/actions)
+**Key features**
 
-![Finance dashboard showing monthly totals and a spending breakdown for fictional transactions](docs/screenshots/personal-finance-tracker.png)
+- Interactive CAPL workbench with CAN frame injection and trace inspection.
+- Deterministic execution using an explicit virtual clock.
+- Trace checks with expected frames, timing constraints and PASS/FAIL verdicts.
+- Romanian-language theory reference and quizzes with persistent progress.
 
-## Vehicle Health Dashboard · Android Automotive OS
+**Try it:** Open Workbench → Start measurement → Inject Rx. Inspect the decoded speed of **100 km/h**, then select Run trace check to verify the expected outgoing frame and timing.
 
-A Kotlin and Jetpack Compose dashboard that consumes simulated vehicle signals via Eclipse KUKSA. It calculates a health score, monitors eight ECUs, and stores service records and alert history on the device with Room. The app expires stale signals and preserves resolved incidents so users can review what happened after the vehicle returns to normal.
+**Quality engineering:** Backend, frontend and Playwright checks run in GitHub Actions, including tests against PostgreSQL.
 
-**Demo scenario.** On an Android Automotive OS emulator, run the app with the Docker Compose simulator. Follow a low tire pressure or ECU heartbeat-loss scenario from the dashboard reading to the active alert, then see the incident move into history after recovery.
+---
 
-**Testing.** The project includes Python simulator tests, Kotlin unit tests for health and maintenance rules, and Android instrumentation tests for Room persistence. The demo runs locally on an emulator.
+## Vehicle Health Dashboard
 
-[![Vehicle Health Dashboard showing the dashboard, maintenance tracker, alerts center, and ECU health monitor](docs/screenshots/vehicle-health-dashboard.png)](docs/screenshots/vehicle-health-dashboard.png)
+**Android Automotive OS | Vehicle Monitoring & Diagnostics**
+
+An Android Automotive proof of concept that reads vehicle telemetry from Eclipse KUKSA, evaluates vehicle health and presents maintenance information, alerts and ECU diagnostics in a Jetpack Compose interface.
+
+**Kotlin · Jetpack Compose · MVVM · Hilt · Room · Eclipse KUKSA · gRPC · Docker**
+
+[**Watch video demo**](https://github.com/MadalinaRVeliche/VehicleHealthDashboard/blob/main/docs/demo/vehicle-health-demo.mp4) · [Automated test runs](https://github.com/MadalinaRVeliche/VehicleHealthDashboard/actions)
+
+[![Vehicle Health Dashboard — four automotive application screens](docs/screenshots/vehicle-health-dashboard.png)](https://github.com/MadalinaRVeliche/VehicleHealthDashboard)
+
+**Key features**
+
+- Vehicle health score and live telemetry dashboard.
+- Maintenance tracking and persistent service history.
+- Alert lifecycle with acknowledgment, recovery and history.
+- Monitoring of eight ECUs, including heartbeat and diagnostic trouble codes.
+- Docker-based simulator with repeatable fault and recovery scenarios.
+
+**Demo scenario:** Follow a low tire pressure or ECU heartbeat-loss event from the dashboard to an active alert, then observe recovery and the retained incident history. The application runs locally on an Android Automotive emulator.
+
+**Quality engineering:** Kotlin/JUnit tests, Python simulator checks, SQLite validation and Android instrumentation tests. CI produces a consolidated Markdown and HTML test report; open a run's Summary to inspect actual results.
+
+---
+
+## Personal Finance Tracker
+
+**Full-Stack Web Application | Personal Finance Management**
+
+A finance application with a React and TypeScript frontend, a FastAPI backend and PostgreSQL persistence. The public demo provides an isolated temporary account with fictional transactions, a 30-minute session and automatic cleanup.
+
+**React · TypeScript · FastAPI · Python · PostgreSQL · Docker · pytest · Vitest · Playwright**
+
+[**Launch live demo**](https://personal-finance-tracker-ac7w.onrender.com/) · [Automated test runs](https://github.com/MadalinaRVeliche/PersonalFinanceTracker/actions)
+
+[![Personal Finance Tracker — monthly totals and spending breakdown](docs/screenshots/personal-finance-tracker.png)](https://personal-finance-tracker-ac7w.onrender.com/)
+
+**Key features**
+
+- Monthly financial overview and spending by category.
+- Transaction management with validated API inputs.
+- Authenticated, user-scoped access to financial data.
+- Temporary demo accounts with fictional data and automatic cleanup.
+
+**Try it:** Select Try Demo — No Account Needed, explore the dashboard and add a sample expense to see the totals update.
+
+**Quality engineering:** pytest covers authentication, authorization and validation; Vitest and Playwright cover frontend and end-to-end flows. GitHub Actions also checks the Docker build.
+
+---
+
+## Technical skills demonstrated
+
+| Area | Technologies & practices |
+| --- | --- |
+| Automotive | CAN, CAPL, ADAS testing, ECU diagnostics, Android Automotive OS, Eclipse KUKSA |
+| Mobile | Kotlin, Jetpack Compose, MVVM, Hilt, Room |
+| Web & backend | React, TypeScript, FastAPI, Python, PostgreSQL, REST APIs |
+| Testing & QA | JUnit, pytest, Vitest, Playwright, Android instrumentation, deterministic simulation |
+| Engineering | Git, GitHub Actions, Docker, CI reporting, data validation and persistence |
+
+---
+
+[GitHub profile — Mădălina Roxana Veliche](https://github.com/MadalinaRVeliche)
